@@ -23,4 +23,4 @@ dist-ssr
 *.sw?
 
 .history
-config.bat
+.env
